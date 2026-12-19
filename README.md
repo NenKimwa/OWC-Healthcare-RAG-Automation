@@ -26,6 +26,10 @@ The workflow follows a simple process:
 4. Supabase searches the stored healthcare information using vector similarity.
 5. The most relevant records are returned with similarity scores.
 
+### Workflow execution
+
+![Healthcare RAG workflow execution](healthcare-rag-workflow.png)
+
 The idea is to find information based on meaning, not just matching words.
 
 ## Tools I used
